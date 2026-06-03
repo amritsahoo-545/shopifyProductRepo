@@ -33,7 +33,8 @@ public class ProductServiceImplDummy implements ProductService {
             (long) (products.size() + 1),
             productRequestDto.getProductName(),
             productRequestDto.getDescription(),
-            productRequestDto.getPrice()
+            productRequestDto.getPrice(),
+            productRequestDto.getQuantity()
         ));
         logger.info("Product created: {}", productRequestDto.getProductName());
     }
@@ -54,9 +55,9 @@ public class ProductServiceImplDummy implements ProductService {
     public void feedProducts() {
         logger.info("In ProductService");
         products = new ArrayList<>();
-        products.add(new ProductResponseDto(1L, "Product 1", "Description 1", 10.0));
-        products.add(new ProductResponseDto(2L, "Product 2", "Description 2", 20.0));
-        products.add(new ProductResponseDto(3L, "Product 3", "Description 3", 30.0));
+        products.add(new ProductResponseDto(1L, "Product 1", "Description 1", 10.0, 100));
+        products.add(new ProductResponseDto(2L, "Product 2", "Description 2", 20.0, 200));
+        products.add(new ProductResponseDto(3L, "Product 3", "Description 3", 30.0, 300));
         logger.info("Products fed: {}", products.size());
     }
 

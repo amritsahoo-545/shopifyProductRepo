@@ -11,5 +11,6 @@ public class ProductRequestDto {
     
     private String productName;
     private String description;
-    private Double price; 
+    private Double price;
+    private Integer quantity; 
 }
