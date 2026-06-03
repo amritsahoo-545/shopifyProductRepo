@@ -1,4 +1,4 @@
-package com.demohub.shopify.services;
+package com.shopify.shopifyProductService.services;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -8,9 +8,9 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 
-import com.demohub.shopify.dtos.ProductRequestDto;
-import com.demohub.shopify.dtos.ProductResponseDto;
-import com.demohub.shopify.exceptions.ProductNotFoundException;
+import com.shopify.shopifyProductService.dtos.ProductRequestDto;
+import com.shopify.shopifyProductService.dtos.ProductResponseDto;
+import com.shopify.shopifyProductService.exceptions.ProductNotFoundException;
 
 @Service(value = "ProductService")
 public class ProductServiceImplDummy implements ProductService {

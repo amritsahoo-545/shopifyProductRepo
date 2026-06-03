@@ -1,4 +1,4 @@
-package com.demohub.shopify.controllers;
+package com.shopify.shopifyProductService.controllers;
 
 import java.util.List;
 import java.util.Map;
@@ -20,9 +20,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 //import org.springframework.context.annotation.Scope;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.demohub.shopify.dtos.ProductRequestDto;
-import com.demohub.shopify.dtos.ProductResponseDto;
-import com.demohub.shopify.services.ProductService;
+import com.shopify.shopifyProductService.dtos.ProductRequestDto;
+import com.shopify.shopifyProductService.dtos.ProductResponseDto;
+import com.shopify.shopifyProductService.services.ProductService;
 
 import lombok.AllArgsConstructor;
 import lombok.experimental.PackagePrivate;
