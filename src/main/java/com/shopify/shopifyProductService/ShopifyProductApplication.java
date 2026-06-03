@@ -1,13 +1,13 @@
-package com.demohub.shopify;
+package com.shopify.shopifyProductService;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ShopifyApplication {
+public class ShopifyProductApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ShopifyApplication.class, args);
+		SpringApplication.run(ShopifyProductApplication.class, args);
 	}
 
 }
