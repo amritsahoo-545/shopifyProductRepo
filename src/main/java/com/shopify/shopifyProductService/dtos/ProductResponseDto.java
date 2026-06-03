@@ -1,4 +1,4 @@
-package com.demohub.shopify.dtos;
+package com.shopify.shopifyProductService.dtos;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

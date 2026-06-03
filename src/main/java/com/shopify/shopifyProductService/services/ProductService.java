@@ -1,10 +1,10 @@
-package com.demohub.shopify.services;
+package com.shopify.shopifyProductService.services;
 
 import java.util.List;
 import java.util.Map;
 
-import com.demohub.shopify.dtos.ProductRequestDto;
-import com.demohub.shopify.dtos.ProductResponseDto;
+import com.shopify.shopifyProductService.dtos.ProductRequestDto;
+import com.shopify.shopifyProductService.dtos.ProductResponseDto;
 
 public interface ProductService {
 

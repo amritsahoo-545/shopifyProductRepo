@@ -1,4 +1,4 @@
-package com.demohub.shopify.exceptions;
+package com.shopify.shopifyProductService.exceptions;
 
 public class ProductNotFoundException extends RuntimeException {
     public ProductNotFoundException(String message) {
