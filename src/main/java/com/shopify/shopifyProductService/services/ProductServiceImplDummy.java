@@ -29,13 +29,20 @@ public class ProductServiceImplDummy implements ProductService {
         if (products == null) {
             products = new ArrayList<>();
         }
-        products.add(new ProductResponseDto(
-            (long) (products.size() + 1),
-            productRequestDto.getProductName(),
-            productRequestDto.getDescription(),
-            productRequestDto.getPrice(),
-            productRequestDto.getQuantity()
-        ));
+        // products.add(new ProductResponseDto(
+        //     (long) (products.size() + 1),
+        //     productRequestDto.getProductName(),
+        //     productRequestDto.getDescription(),
+        //     productRequestDto.getPrice(),
+        //     productRequestDto.getQuantity()
+        // ));
+        products.add(ProductResponseDto.builder()
+            .id((long) (products.size() + 1))
+            .productName(productRequestDto.getProductName())
+            .description(productRequestDto.getDescription())
+            .price(productRequestDto.getPrice())
+            .quantity(productRequestDto.getQuantity())
+            .build());
         logger.info("Product created: {}", productRequestDto.getProductName());
     }
 
@@ -55,9 +62,27 @@ public class ProductServiceImplDummy implements ProductService {
     public void feedProducts() {
         logger.info("In ProductService");
         products = new ArrayList<>();
-        products.add(new ProductResponseDto(1L, "Product 1", "Description 1", 10.0, 100));
-        products.add(new ProductResponseDto(2L, "Product 2", "Description 2", 20.0, 200));
-        products.add(new ProductResponseDto(3L, "Product 3", "Description 3", 30.0, 300));
+        products.add(ProductResponseDto.builder()
+            .id(1L)
+            .productName("Product 1")
+            .description("Description 1")
+            .price(10.0)
+            .quantity(100)
+            .build());
+        products.add(ProductResponseDto.builder()
+            .id(2L)
+            .productName("Product 2")
+            .description("Description 2")
+            .price(20.0)
+            .quantity(200)
+            .build());
+        products.add(ProductResponseDto.builder()
+            .id(3L)
+            .productName("Product 3")
+            .description("Description 3")
+            .price(30.0)
+            .quantity(300)
+            .build());
         logger.info("Products fed: {}", products.size());
     }
 
